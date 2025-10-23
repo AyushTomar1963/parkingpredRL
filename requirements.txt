@@ -1,0 +1,13 @@
+# Core RL Libraries
+gymnasium[classic-control]==0.29.1
+numpy<2.0
+
+# Deep Learning
+tensorflow==2.20.0
+keras>=3.0.0
+
+# Visualization
+opencv-python==4.12.0.88
+
+# Utilities
+matplotlib>=3.7.0
